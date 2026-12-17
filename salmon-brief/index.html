@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salmon by the gram</title>
+<meta name="claude:search" content="A one-page director's brief and storyboard for a short food film: a thumb drags a gram slider in a meal app while a chef in black gloves lifts a matching piece of salmon onto a scale. Includes an animated split-screen preview, five beats with timing, camera set-ups, light, props, colour swatches and edit rules. Warm walnut, oat and sunlight look, like a shot list or treatment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#efe5d6,#1b120d);--ink:light-dark(#2b1a11,#f1e6d6);--soft:light-dark(#6b5242,#bfa98f);
+--band:light-dark(#3a2418,#2a1b13);--bandink:#f3e8d8;--card:light-dark(#f8f1e6,#251912);
+--line:light-dark(#d9c8b1,#3c2a1f);--red:#e5462b;--wine:light-dark(#7a1f2b,#d36a76);--camel:#b98a5b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:700}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;margin-bottom:18px}
+h3{font-size:19px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.dark{background:var(--band);color:var(--bandink)}
+.dark .muted{color:#cdb79c}
+.muted{color:var(--soft)}
+.scroll{overflow-x:auto;display:flex;gap:8px;padding-bottom:4px}
+.scroll a{flex:none;color:inherit;text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+.scroll a:hover{border-color:var(--camel)}
+
+/* hero */
+.top{display:grid;grid-template-columns:minmax(0,1fr);gap:16px 32px;align-items:end;margin-bottom:22px}
+.lede{font-size:18px;margin-top:12px;max-width:60ch}
+.frame{position:relative;display:grid;grid-template-columns:1fr 1fr;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 60px -30px rgba(40,20,10,.6)}
+.frame>div{position:relative;overflow:hidden;container-type:inline-size}
+.frame svg{display:block;width:100%;height:100%}
+.tag{position:absolute;left:12px;top:12px;background:rgba(20,12,8,.62);color:#f3e8d8;font-size:13px;padding:4px 10px;border-radius:6px;z-index:5}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.ctl button{font:600 16px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.ctl button:focus-visible{outline:3px solid var(--camel);outline-offset:2px}
+#cap{font-size:15px;color:var(--soft);margin-left:auto}
+
+/* phone close-up */
+.desk{position:absolute;inset:0;background:linear-gradient(160deg,#c8a47b,#8a5f3c 70%,#6b4529)}
+.desk::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,236,200,.38) 0 34%,transparent 34% 41%,rgba(255,236,200,.22) 41% 60%,transparent 60%)}
+.phone{position:absolute;left:8cqw;width:88cqw;top:-14cqw;bottom:-30cqw;background:#121010;border-radius:12cqw;padding:3cqw;transform:rotate(-4deg);box-shadow:-6cqw 8cqw 10cqw rgba(30,15,5,.45)}
+.screen{height:100%;background:#f6f5f2;border-radius:9.5cqw;padding:26cqw 5cqw 0;color:#141414;font-family:Inter,sans-serif;overflow:hidden}
+.sel{display:inline-block;background:var(--red);color:#fff;font-size:3.6cqw;padding:1.4cqw 5cqw 1.4cqw 3cqw;border-radius:3cqw 3cqw 0 0}
+.crd{border:.6cqw solid var(--red);border-radius:0 3cqw 3cqw 3cqw;background:#fff;padding:4.5cqw 4cqw 3cqw}
+.ttl{font-weight:700;font-size:5.2cqw;letter-spacing:-.01em}
+.row{display:flex;align-items:center;gap:2.4cqw;margin:2.4cqw 0 5cqw;font-size:4.4cqw}
+.chip{background:#eeece8;font-weight:700;padding:1cqw 2.4cqw;border-radius:1.6cqw}
+.gf{width:6.4cqw;height:6.4cqw;border-radius:50%;background:#d98a1e;color:#fff;font-size:2.6cqw;display:grid;place-items:center;font-weight:700}
+.track{position:relative;height:16cqw;border-bottom:.4cqw solid #ddd;margin:0 -4cqw}
+.track i{position:absolute;bottom:0;width:.3cqw;height:2cqw;background:#bbb}
+.track b{position:absolute;bottom:4cqw;transform:translateX(-50%);font-weight:400;font-size:3.4cqw;color:#666}
+.pill{position:absolute;bottom:3cqw;transform:translateX(-50%);background:var(--red);color:#fff;font-size:5cqw;padding:1.6cqw 4.4cqw;border-radius:4cqw;white-space:nowrap}
+.mac{display:grid;grid-template-columns:repeat(4,1fr);margin-top:3.4cqw;font-size:3.2cqw;color:#444}
+.mac strong{display:block;font-size:4.6cqw;color:#111;font-weight:500}
+.thumb{position:absolute;width:22cqw;height:70cqw;top:67cqw;border-radius:11cqw 11cqw 8cqw 8cqw;background:linear-gradient(90deg,#c98d6e,#e6b496 45%,#d39d7e);box-shadow:-2cqw 3cqw 5cqw rgba(40,20,10,.35);transform:translateX(-50%) rotate(-14deg);transform-origin:50% 10%;z-index:4}
+.thumb::before{content:"";position:absolute;left:3.6cqw;right:3.6cqw;top:2.6cqw;height:12cqw;border-radius:8cqw 8cqw 4cqw 4cqw;background:linear-gradient(#f2d3c2,#e2b9a2);opacity:.85}
+.mv{transition:left .9s cubic-bezier(.55,0,.2,1)}
+
+/* beats */
+.beats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.beat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.beat .t{font:600 14px Inter,sans-serif;color:var(--wine);margin-bottom:6px}
+.beat .who{font-size:14px;color:var(--soft);margin-bottom:8px}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:6px 0 26px}
+.bar span{display:block}
+.bk{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin:-16px 0 26px}
+
+/* setups */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.setup dl{display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 14px;margin:12px 0 0}
+.setup dt{color:#cdb79c;font-size:15px}
+.setup dd{margin:0}
+.setup{border-top:2px solid var(--camel);padding-top:16px}
+
+/* swatches */
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:8px 0 28px}
+.sw div{border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.sw i{display:block;height:64px}
+.sw p{font-size:14px;margin:8px 10px 10px;line-height:1.35}
+ul.chk{list-style:none;padding:0;margin:0;columns:2 260px;column-gap:28px}
+ul.chk li{break-inside:avoid;padding:8px 0 8px 28px;border-bottom:1px solid var(--line);position:relative}
+ul.chk li::before{content:"";position:absolute;left:0;top:13px;width:14px;height:14px;border:2px solid var(--camel);border-radius:3px}
+.dont li::before{border-color:var(--wine);border-radius:50%}
+.big{font:700 clamp(22px,2.6vw,30px)/1.2 "Inter Tight",sans-serif;max-width:30ch}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft);font-weight:600}
+@media(max-width:700px){.top{grid-template-columns:1fr}#cap{margin-left:0;width:100%}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--soft)}}
+@media(prefers-reduced-motion:reduce){.mv,.pc,#hand{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band">
+<div class="wrap">
+ <div class="top">
+  <div>
+   <h1>Salmon by the gram</h1>
+   <p class="lede">The thumb sets the weight. The chef serves exactly that. One idea, two close-ups, cut on the action — 10 to 12 seconds.</p>
+  </div>
+  <nav class="scroll" aria-label="Sections"><a href="#beats">Beats</a><a href="#camera">Camera</a><a href="#set">Set &amp; light</a><a href="#props">Props</a><a href="#edit">Edit</a></nav>
+ </div>
+
+ <div class="frame" aria-label="Animated split-screen preview of the film">
+  <div>
+   <span class="tag">B · Chef</span>
+   <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+     <linearGradient id="wood" x1="0" x2="1" y1="0" y2=".25"><stop offset="0" stop-color="#7a4e2e"/><stop offset=".5" stop-color="#9a6a42"/><stop offset="1" stop-color="#6a4126"/></linearGradient>
+     <linearGradient id="sear" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#e99a5c"/><stop offset=".55" stop-color="#c9602d"/><stop offset="1" stop-color="#8e3a18"/></linearGradient>
+     <linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#8d8a86"/><stop offset=".5" stop-color="#e2dfda"/><stop offset="1" stop-color="#7d7a76"/></linearGradient>
+     <g id="fil">
+      <ellipse cx="6" cy="34" rx="62" ry="12" fill="#2a160b" opacity=".35"/>
+      <path d="M-58,-20 C-60,-34 -40,-38 -10,-36 C20,-38 52,-36 58,-22 C64,-4 60,22 50,30 C30,40 -30,40 -50,30 C-62,22 -62,-6 -58,-20Z" fill="url(#sear)"/>
+      <path d="M-40,-30 C-44,-6 -44,14 -36,32 M-14,-35 C-18,-8 -16,16 -10,36 M14,-36 C10,-10 12,16 18,36 M40,-32 C36,-8 38,14 44,30" stroke="#f6c08f" stroke-width="2" fill="none" opacity=".55"/>
+      <ellipse cx="-26" cy="-14" rx="9" ry="5" fill="#5a2410" opacity=".55"/><ellipse cx="22" cy="6" rx="11" ry="5" fill="#5a2410" opacity=".45"/><ellipse cx="-4" cy="20" rx="7" ry="4" fill="#5a2410" opacity=".5"/>
+      <path d="M-56,-22 C-50,-34 -10,-37 20,-36 C44,-36 54,-30 57,-22" stroke="#ffe0bf" stroke-width="2" fill="none" opacity=".7"/>
+     </g>
+    </defs>
+    <rect width="400" height="500" fill="url(#wood)"/>
+    <g stroke="#3d2414" stroke-width="2" fill="none" opacity=".25">
+     <path d="M0,60 C120,48 260,80 400,56"/><path d="M0,140 C140,130 250,156 400,132"/><path d="M0,230 C110,222 280,248 400,226"/><path d="M0,320 C150,312 260,336 400,318"/><path d="M0,420 C120,410 270,436 400,414"/>
+    </g>
+    <polygon points="0,0 230,0 400,190 400,330 0,40" fill="#fff1d6" opacity=".2"/>
+    <polygon points="0,90 0,170 400,470 400,390" fill="#fff1d6" opacity=".14"/>
+    <polygon points="0,40 400,330 400,390 0,90" fill="#2a160b" opacity=".12"/>
+    <rect x="0" y="0" width="400" height="500" fill="#e9d9bf" opacity=".0"/>
+    <!-- linen -->
+    <path d="M300,0 L400,0 L400,110 C360,96 330,70 300,0Z" fill="#e8dcc7" opacity=".9"/>
+    <!-- scale -->
+    <g>
+     <ellipse cx="206" cy="372" rx="132" ry="40" fill="#1a0f08" opacity=".35"/>
+     <ellipse cx="200" cy="366" rx="124" ry="40" fill="#1b1614"/>
+     <ellipse cx="200" cy="356" rx="118" ry="34" fill="#2c2622"/>
+     <path d="M86,350 A118,34 0 0 1 300,336" stroke="#8a7f76" stroke-width="2" fill="none" opacity=".7"/>
+     <rect x="166" y="392" width="68" height="24" rx="5" fill="#0c0a09"/>
+     <text id="disp" x="200" y="410" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="600" fill="#f2d7ae">78 g</text>
+    </g>
+    <g id="p234" class="pc"><g transform="scale(1.12)"><use href="#fil"/></g></g>
+    <g id="p156" class="pc"><g transform="scale(.9)"><use href="#fil"/></g></g>
+    <g id="p78" class="pc"><g transform="scale(.64)"><use href="#fil"/></g></g>
+    <g id="hand">
+     <path d="M-10,-6 L-16,-150 M10,-6 L16,-150" stroke="url(#steel)" stroke-width="5" stroke-linecap="round"/>
+     <rect x="-30" y="-215" width="60" height="78" rx="26" fill="#121011"/>
+     <path d="M-22,-200 C-12,-208 10,-208 22,-198" stroke="#4a4446" stroke-width="3" fill="none"/>
+     <rect x="-26" y="-420" width="52" height="215" rx="20" fill="#0d0b0c"/>
+    </g>
+   </svg>
+  </div>
+  <div>
+   <span class="tag">A · Phone</span>
+   <div class="desk"></div>
+   <div class="phone"><div class="screen">
+    <span class="sel">● Selected</span>
+    <div class="crd">
+     <div class="ttl">Wild-Caught Sockeye Salmon</div>
+     <div class="row"><span id="price">$5.60</span><span class="chip" id="cal">118 CAL</span><span class="gf">GF</span></div>
+     <div class="track" id="track"><span class="pill mv" id="pill">78 g</span></div>
+     <div class="mac"><div>Protein<strong id="mp">18 g</strong></div><div>Fat<strong id="mf">4 g</strong></div><div>Carbs<strong id="mc">2.5 g</strong></div><div>Fiber<strong id="mb">0.5 g</strong></div></div>
+    </div>
+   </div></div>
+   <div class="thumb mv" id="thumb"></div>
+  </div>
+ </div>
+
+ <div class="ctl">
+  <button id="play" aria-pressed="true">Pause</button>
+  <button data-g="78">78 g</button>
+  <button data-g="156">156 g</button>
+  <button data-g="234">234 g</button>
+  <span id="cap">Beat 1 · thumb rests at 78 g</span>
+ </div>
+ <p class="muted" style="font-size:14px;margin-top:10px">Preview is a sketch of the idea, not the final look. Numbers scale from the app's 156 g card.</p>
+</div>
+</section>
+
+<section class="band dark" id="beats">
+<div class="wrap">
+ <h2>Five beats, cut on the action</h2>
+ <p class="muted">Each cut happens the instant the slider lands. The chef's hand is already moving when we arrive.</p>
+ <div class="bar" aria-hidden="true"><span style="flex:2;background:#e5462b"></span><span style="flex:3;background:#b98a5b"></span><span style="flex:2;background:#e5462b"></span><span style="flex:3;background:#b98a5b"></span><span style="flex:1.5;background:#f3e8d8"></span></div>
+ <div class="bk"><span>Red = phone (A)</span><span>Camel = chef (B)</span><span>Light = end frame</span></div>
+ <div class="beats" id="beatlist"></div>
+</div>
+</section>
+
+<section class="band" id="camera">
+<div class="wrap">
+ <h2>Two set-ups, same light, same surface</h2>
+ <p>Shoot both on the same table, same window, same hour. That's what makes the split screen feel like one world.</p>
+ <div class="two" style="margin-top:20px">
+  <div class="setup"><h3>A · The phone</h3><dl>
+   <dt>Framing</dt><dd>Tight on the salmon card. Phone edges bleed off frame. We never see the full screen, only the slider, the name and the macros.</dd>
+   <dt>Angle</dt><dd>Top-down or 15° off top. Phone tilted slightly, resting in the left hand on the wood.</dd>
+   <dt>Lens</dt><dd>Macro 90–100 mm, f/4–5.6 so the whole card is sharp.</dd>
+   <dt>Action</dt><dd>One slow, confident thumb drag. Clean natural nails. No jewellery.</dd>
+   <dt>Screen</dt><dd>Brightness ~70%, matte screen protector against glare. Also record the screen itself so the edit can replace it if it flares.</dd>
+  </dl></div>
+  <div class="setup" style="border-color:var(--wine)"><h3>B · The chef</h3><dl>
+   <dt>Framing</dt><dd>Only hands, tongs, salmon, scale. No face, no apron logo. Scale sits low-centre.</dd>
+   <dt>Angle</dt><dd>45° from the front, low enough to see the fillet lift off the board and land.</dd>
+   <dt>Lens</dt><dd>50–85 mm, f/2.8. Background falls soft into wood and light.</dd>
+   <dt>Action</dt><dd>Black nitrile gloves, steel tongs. Lift, small pause in the air, set it down. The scale reads the same grams as the app.</dd>
+   <dt>Speed</dt><dd>Shoot 60 fps for a gentle slow-down on the lift.</dd>
+  </dl></div>
+ </div>
+</div>
+</section>
+
+<section class="band dark" id="set">
+<div class="wrap">
+ <h2>Warm wood, low sun, nothing else</h2>
+ <p class="big">One window, late afternoon. Light rakes across the table from the left and catches the glaze on the salmon.</p>
+ <div class="sw" id="sw" style="margin-top:20px"></div>
+ <div class="two">
+  <div><h3>Light</h3><p>Single hard key from camera left, low (the "sunlight"). White bounce card on the right to lift the shadows a little, not erase them. Optional: a branch or window-frame shadow across the board. No overhead light, no ring light.</p></div>
+  <div><h3>Surface</h3><p>Walnut or dark oak board. Behind it, beige plaster or oat linen. Only three objects in frame for B: salmon, scale, tongs. A folded linen napkin at the edge is the maximum décor.</p></div>
+ </div>
+</div>
+</section>
+
+<section class="band" id="props">
+<div class="wrap">
+ <h2>Props and the two things to avoid</h2>
+ <div class="two">
+  <div><h3>Bring</h3><ul class="chk" id="props-list"></ul></div>
+  <div><h3>Don't</h3><ul class="chk dont" id="dont-list"></ul></div>
+ </div>
+</div>
+</section>
+
+<section class="band" id="edit" style="padding-top:0">
+<div class="wrap">
+ <h2>Edit rules</h2>
+ <div style="overflow-x:auto"><table class="stack"><thead><tr><th>Topic</th><th>Rule</th></tr></thead><tbody id="rules"></tbody></table></div>
+</div>
+</section>
+
+<script>
+{
+const beats=[
+ ["0:00–0:02","A · Phone","Thumb on the slider at 78 g. It drags right. The pill lands on 156 g, calories and macros jump."],
+ ["0:02–0:05","B · Chef","Gloved hand lifts the 156 g fillet with tongs, holds it a beat in the light, sets it on the scale: 156 g."],
+ ["0:05–0:07","A · Phone","Thumb drags back left. Lands on 78 g. Numbers drop."],
+ ["0:07–0:10","B · Chef","The big piece goes back. The hand picks the smaller piece, sets it on the scale: 78 g."],
+ ["0:10–0:11.5","A · End","Thumb taps Add to Cart. Hold the frame half a second. Logo only if the brand needs it."]];
+document.getElementById('beatlist').innerHTML=beats.map(b=>`<div class="beat" style="background:rgba(255,240,220,.06);border-color:rgba(255,240,220,.14)"><div class="t" style="color:#f2b79d">${b[0]}</div><div class="who muted">${b[1]}</div><p style="margin:0">${b[2]}</p></div>`).join('');
+
+const sw=[["#6b4126","Walnut board"],["#e6d8c1","Oat linen / plaster"],["#f6dcae","Low sun, warm 3200–4000K"],["#c9602d","Seared salmon"],["#121011","Black gloves"],["#e5462b","App red, only on screen"]];
+document.getElementById('sw').innerHTML=sw.map(s=>`<div style="background:rgba(255,240,220,.06);border-color:rgba(255,240,220,.14)"><i style="background:${s[0]}"></i><p>${s[1]}</p></div>`).join('');
+
+const props=["3 seared sockeye fillets cut to 78 g, 156 g and 234 g (weigh them), plus 2 backups each","Minimal matte black kitchen scale with a clean digital readout","Steel offset tongs (or a long carving fork)","Black nitrile gloves, fresh pair per take","Walnut board, linen napkin, beige backdrop","Phone with the app open on the salmon card, Do Not Disturb on, 100% battery","Matte screen protector, microfibre cloth, oil spray for a fresh sheen on the fish"];
+const dont=["Text, stickers or callouts on top of the shot. The app screen is the only graphic.","Busy props: herbs, lemons, plates, sauces, cutlery spreads.","Cool or mixed light. If a lamp turns the image blue, switch it off.","Seeing the chef's face or the person's phone notifications.","Fast swipes. The drag must be slow enough to read the numbers."];
+document.getElementById('props-list').innerHTML=props.map(p=>`<li>${p}</li>`).join('');
+document.getElementById('dont-list').innerHTML=dont.map(p=>`<li>${p}</li>`).join('');
+
+const rules=[["Format","Shoot both in 4K horizontal. Deliver a 9:16 reel (A on top, B below, or alternating full-frame cuts) and a 4:5 feed cut (side by side, chef left, phone right)."],["Sync","Cut to B on the frame the slider stops. The scale reading appears the moment the fillet lands, never before."],["Sound","Real sound only: a soft haptic tick on the slider, the tongs, the fillet touching the scale. Optional quiet piano or nothing."],["Grade","Warm, soft contrast, creamy highlights. Keep the salmon orange, not red. Keep the app red true."],["The app","In the real app the ruler may scroll under a fixed pill. Shoot it however the app actually behaves. The point is: the number changes, the plate changes."]];
+document.getElementById('rules').innerHTML=rules.map(r=>`<tr><td style="font-weight:600;width:9em">${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+
+/* preview */
+const $=i=>document.getElementById(i);
+const pct=g=>20+(g-78)/78*30;
+const track=$('track');
+[78,156,234].forEach(g=>{const b=document.createElement('b');b.style.left=pct(g)+'%';b.textContent=g+' g';track.appendChild(b)});
+for(let i=0;i<=40;i++){const t=document.createElement('i');t.style.left=(i*2.5)+'%';if(i%4==0)t.style.height='3cqw';track.appendChild(t)}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rest={78:[318,170],156:[200,120],234:[82,180]};
+const scale=[200,330];
+const ease='transform .75s cubic-bezier(.55,0,.2,1)';
+const pcs={78:$('p78'),156:$('p156'),234:$('p234')};
+const hand=$('hand');
+const put=(el,x,y)=>{el.style.transform=`translate(${x}px,${y}px)`};
+const sleep=ms=>new Promise(r=>setTimeout(r,reduce?0:ms));
+Object.entries(pcs).forEach(([g,el])=>{el.style.transition=ease;put(el,...rest[g])});
+hand.style.transition=ease;put(hand,200,-260);
+let cur=78;put(pcs[78],...scale);
+let run=0;
+const fmt=n=>Number.isInteger(n)?n:n.toFixed(1);
+function phone(g){
+ const k=g/156;
+ $('pill').style.left=pct(g)+'%';$('thumb').style.left=(pct(g)*.92+4)+'%';
+ $('pill').textContent=g+' g';$('price').textContent='$'+(11.2*k).toFixed(2);
+ $('cal').textContent=Math.round(236*k)+' CAL';
+ $('mp').textContent=fmt(Math.round(36*k*2)/2)+' g';$('mf').textContent=fmt(Math.round(8*k*2)/2)+' g';
+ $('mc').textContent=fmt(Math.round(5*k*2)/2)+' g';$('mb').textContent=fmt(Math.round(1*k*2)/2)+' g';
+}
+async function chef(g,id){
+ if(g!==cur){put(pcs[cur],...rest[cur]);}
+ const [rx,ry]=rest[g];
+ $('disp').textContent='0 g';
+ put(hand,rx,ry-4);await sleep(800);if(id!==run)return;
+ put(hand,scale[0],scale[1]-4);put(pcs[g],...scale);pcs[g].parentNode.appendChild(pcs[g]);hand.parentNode.appendChild(hand);
+ await sleep(800);if(id!==run)return;
+ $('disp').textContent=g+' g';
+ put(hand,200,-260);cur=g;
+}
+async function go(g,label){
+ const id=++run;
+ document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g==g));
+ $('cap').textContent=label||`Thumb drags to ${g} g`;
+ phone(g);await sleep(1000);if(id!==run)return;
+ $('cap').textContent=`Chef sets the ${g} g piece on the scale`;
+ await chef(g,id);
+}
+phone(78);
+let playing=!reduce,timer=null;
+const seq=[[156,'Beat 1 · thumb drags right to 156 g'],[78,'Beat 3 · thumb drags back to 78 g']];let si=0;
+function loop(){if(!playing)return;const s=seq[si++%2];go(s[0],s[1]);timer=setTimeout(loop,4200)}
+const pb=$('play');
+function setPlay(v){playing=v;pb.textContent=v?'Pause':'Play';pb.setAttribute('aria-pressed',v);clearTimeout(timer);if(v)loop()}
+pb.addEventListener('click',()=>setPlay(!playing));
+document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{setPlay(false);go(+b.dataset.g)}));
+setPlay(playing);
+}
+</script>
+</body>
+</html>
